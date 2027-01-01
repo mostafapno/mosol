@@ -12,6 +12,7 @@ gu
 jo
 nhi
 uhi
+hi
 hjo
 ih
 hi
